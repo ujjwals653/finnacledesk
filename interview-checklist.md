@@ -38,8 +38,8 @@ For each question, write two or three sentences in your own words, with one real
 1.
 2.
 3.
-4.
+4. When the Gemini API fails the @retry decorator automatically retries 3 times waiting 1s, 2s and 4s resp. If all attempts fail, we raise GeminiAPIError, handler catches this error and displays a friendly message to the user.
 5.
 6.
-7.
+7. One answer cost from 50-100 tokens.
 8.
