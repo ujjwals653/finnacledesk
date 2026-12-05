@@ -36,10 +36,10 @@ Some answers come from what **you** built, and some from the full FinnacleDesk y
 For each question, write two or three sentences in your own words, with one real number or file name from your build.
 
 1.
-2.
+2. The unit test test_module2.py has fake data with predictable behaviour which is used for testing if the RAG is working correctly or not. We also have edge cases testing found_rule_ids(). We are checking the number of indexes to to match to how many rules are there in the handbook
 3.
 4. When the Gemini API fails the @retry decorator automatically retries 3 times waiting 1s, 2s and 4s resp. If all attempts fail, we raise GeminiAPIError, handler catches this error and displays a friendly message to the user.
 5.
-6.
+6. The data structure we are using is vector embeddings which are high-dimentional vectors. These are more efficient compared to standard table based databases for the AI.
 7. One answer cost from 50-100 tokens.
 8.
