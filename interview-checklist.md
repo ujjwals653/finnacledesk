@@ -37,9 +37,9 @@ For each question, write two or three sentences in your own words, with one real
 
 1.
 2. The unit test test_module2.py has fake data with predictable behaviour which is used for testing if the RAG is working correctly or not. We also have edge cases testing found_rule_ids(). We are checking the number of indexes to to match to how many rules are there in the handbook
-3.
+3. If the metadata or context is missing employee ID the tool returns an error. If it has a ID not in the csv, it return Empty string.
 4. When the Gemini API fails the @retry decorator automatically retries 3 times waiting 1s, 2s and 4s resp. If all attempts fail, we raise GeminiAPIError, handler catches this error and displays a friendly message to the user.
-5.
+5. The model recieve the user's question and user context which is user's context which is information of the user. The asker's identity is never taken from the question only from the context. The .env are also never sent. The model also recieve's top 5 passages from the handbook matching the question's embedding which we got from the gemini-embedding-2.
 6. The data structure we are using is vector embeddings which are high-dimentional vectors. These are more efficient compared to standard table based databases for the AI.
 7. One answer cost from 50-100 tokens.
 8.
